@@ -7,8 +7,6 @@
 
 ---
 ### Map Page
-* Google Maps API
-* Query
-* Data Table
+* [API](https://github.com/comp129-spr19/project2-osvaldo-s-children/wiki/Map-Page)
 
 
