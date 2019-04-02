@@ -1,7 +1,7 @@
 Mokito is a mock framework that allows us to create and configure simulated interactions or objects to test the website. Since we are using Django and Python we will be applying it in the following ways.
 
 # Tips for Mokito in Python
-### Using for External API
+### For External API
 * Be wary of using 3rd party API if the service does not agree with applications that can work with (in our case) Django and Python
 - a recommended API is OAuth: OAuth requires your application to communicate with an external server, it involves real user data, and your application relies on its success in order to gain access to its APIs. 
 
@@ -10,11 +10,11 @@ Mokito is a mock framework that allows us to create and configure simulated inte
 
 `pip install nose request`
 
-** The mock library is used for testing Python code by replacing parts of your system with mock objects. NOTE: The mock library is part of unittest if you are using Python 3.3 or greater.
-** The nose library extends the built-in Python unittest module to make testing easier. You can use unittest or other third-party libraries such as pytest to achieve the same results
+** The mock library is used for testing Python code by replacing parts of your system with mock objects. NOTE: The mock library is part of the unit test if you are using Python 3.3 or greater.
+** The nose library extends the built-in Python unit test module to make testing easier. You can use unit test or other third-party libraries such as pytest to achieve the same results
 ** The requests library greatly simplifies HTTP calls in Python.
 
-The remaining steps if we chose to go this route is connected to the link for External API's in Python. It sets up a way to test the JSON component of our code (which may have tie into mapping for us) while using python and mokito principles.
+The remaining steps if we chose to go this route is connected to the link for External API's in Python. It sets up a way to test the JSON component of our code (which may have a tie into mapping for us) while using python and mokito principles.
 
 
 
