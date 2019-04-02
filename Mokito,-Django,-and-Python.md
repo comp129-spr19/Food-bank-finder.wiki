@@ -3,7 +3,7 @@ Mokito is a mock framework that allows us to create and configure simulated inte
 # Tips for Mokito in Python
 ### Using for External API
 * Be wary of using 3rd party API if the service does not agree with applications that can work with (in our case) Django and Python
-- a recommended APi is OAuth 
+- a recommended API is OAuth 
 *
 
 
