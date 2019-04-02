@@ -8,8 +8,8 @@
 
 ---
 ### Map Page
-*Google Maps API
-*Query
-*Data Table
+* Google Maps API
+* Query
+* Data Table
 
 
