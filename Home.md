@@ -2,8 +2,7 @@
 ---
 
 ### Home Page
-* Page Layout
-* Connecting Pages
+* API
 
 
 ---
