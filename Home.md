@@ -12,7 +12,7 @@
 
 ---
 ### Mokito
-* Reference/Guidance
+* [Reference/Guidance](https://github.com/comp129-spr19/project2-osvaldo-s-children/wiki/Mokito,-Django,-and-Python)
 
 
 ---
