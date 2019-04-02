@@ -1,5 +1,7 @@
 Mokito is a mock framework that allows us to create and configure simulated interactions or objects to test the website. Since we are using Django and Python we will be applying it in the following ways.
 
+# Tips for Mokito in Python
+* 
 
 
 
