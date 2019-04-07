@@ -6,6 +6,11 @@
 
 
 ---
+### Installing and Setting Up QUnit Tests
+* [Installing and and Setting Up QUnit Tests](https://github.com/comp129-spr19/project2-osvaldo-s-children/wiki/Installing-and-Setting-up-QUnit-Tests)
+
+
+---
 ### Map Page
 * [API](https://github.com/comp129-spr19/project2-osvaldo-s-children/wiki/Map-Page)
 
