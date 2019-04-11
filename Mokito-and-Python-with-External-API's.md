@@ -1,1 +1,0 @@
-This page is about Mokito, python, and the use of API's
