@@ -1,1 +1,0 @@
-This page will be all about Mokito and Python
